@@ -2,6 +2,8 @@
 
 An enterprise-grade **design-time AI tool** that reads SOW (Statement of Work) documents — via text, PDF, or DOCX uploads — generates executable JSON configuration blueprints, simulates them against live APIs, and deploys them to a middleware gateway. All with zero manual coding.
 
+**Live Demo:** [https://agentic-config-integration-engine-o.vercel.app/](https://agentic-config-integration-engine-o.vercel.app/)
+
 ---
 
 ## Architecture
